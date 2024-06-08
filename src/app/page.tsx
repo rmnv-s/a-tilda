@@ -10,7 +10,6 @@ export default function Home() {
 				</div>
 				<p>custom your tilda projects</p>
 			</main>
-			<p>2024</p>
 		</>
 	);
 }
