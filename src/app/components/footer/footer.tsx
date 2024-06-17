@@ -1,9 +1,5 @@
 const Footer = () => {
-	return (
-		<footer id="footer" className="">
-			<p>2024</p>
-		</footer>
-	);
+	return <footer id="footer" className=""></footer>;
 };
 
 export default Footer;

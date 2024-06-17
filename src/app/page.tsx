@@ -1,14 +1,16 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import s from "./page.module.css";
+import Header from "./components/header/header";
 
 export default function Home() {
 	return (
 		<>
-			<main className={styles.main}>
-				<div className={styles.center}>
-					<h1>A TILDA</h1>
-				</div>
-				<p>custom your tilda projects</p>
+			<main className={s.main}>
+				<Header />
+				<h1 className={s.heading}>
+					<span>Бесплатная</span>
+					Библиотека модификаций для&nbsp;тильды
+				</h1>
+				<p>скоро — следите за новостями</p>
 			</main>
 		</>
 	);
