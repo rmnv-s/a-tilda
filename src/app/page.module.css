@@ -7,13 +7,25 @@
 }
 
 .heading {
+	position: relative;
 	font-size: calc(32px + 64 * (100vw - 320px) / 1580);
 	line-height: 120%;
 	text-transform: uppercase;
 	text-align: center;
 	max-width: 905px;
 	letter-spacing: calc(1em / 20);
-	position: relative;
+
+	animation: colorText 5s ease-in-out infinite;
+	-webkit-animation: colorText 10s infinite linear;
+	background: linear-gradient(to right, #7308fa, #e239fb, #242038, #445552);
+	background-size: 300%;
+	background-clip: text;
+	-webkit-background-clip: text;
+	color: transparent;
+
+	overflow-wrap: break-word;
+	text-rendering: optimizelegibility;
+	-moz-osx-font-smoothing: grayscale;
 }
 .main span {
 	position: absolute;
@@ -35,4 +47,16 @@
 .main p {
 	color: #4a0aff;
 	opacity: 0.5;
+}
+
+@keyframes colorText {
+	0% {
+		background-position: 0 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0 50%;
+	}
 }
