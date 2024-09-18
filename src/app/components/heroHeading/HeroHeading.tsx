@@ -15,7 +15,7 @@ export default function HeroHeading() {
                 initial="initial"
                 animate="animate"
             >
-                <span>Бесплатная</span>
+                {/* <span>Бесплатная</span> */}
                 Библиотека
                 <br />
                 модификаций <br />

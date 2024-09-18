@@ -1,5 +1,9 @@
 .heading {
-    position: relative;
+    position: absolute;
+    top: 35%;
+    /* left: 50%; */
+    transform: translate(-50%, -50%);
+
     font-size: calc(32px + 64 * (100vw - 320px) / 1580);
     line-height: 120%;
     text-transform: uppercase;
