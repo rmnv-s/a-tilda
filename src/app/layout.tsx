@@ -1,27 +1,12 @@
 import type { Metadata } from "next";
-
 import "./globals.css";
 import localFont from "next/font/local";
-
+import SmoothScrolling from "./components/smoothScrolling/smoothScrolling";
+import Header from "./components/header/header";
 import Footer from "./components/footer/footer";
 import { YandexMetrica } from "./components/yandexMetrica/YandexMetrica";
 
-const atildaFont = localFont({
-    src: [
-        {
-            path: "./components/assets/fonts/Atilda-regular.woff2",
-            weight: "400",
-            style: "normal",
-        },
-        {
-            path: "./components/assets/fonts/Atilda-bold.woff2",
-            weight: "700",
-            style: "bold",
-        },
-    ],
-});
-
-export const eneFont = localFont({
+const eneFont = localFont({
     src: [
         {
             path: "./components/assets/fonts/Ene-Regular.woff2",
@@ -41,6 +26,21 @@ export const eneFont = localFont({
     ],
 });
 
+export const atildaFont = localFont({
+    src: [
+        {
+            path: "./components/assets/fonts/Atilda-regular.woff2",
+            weight: "400",
+            style: "normal",
+        },
+        {
+            path: "./components/assets/fonts/Atilda-bold.woff2",
+            weight: "700",
+            style: "bold",
+        },
+    ],
+});
+
 export const metadata: Metadata = {
     title: "A-tilda",
     description: "кастомизируй тильду",
@@ -54,10 +54,11 @@ export default function RootLayout({
 }>) {
     return (
         <html suppressHydrationWarning lang="ru">
-            <body className={atildaFont.className}>
+            <body className={eneFont.className}>
                 <YandexMetrica yid={97520895} />
+                <Header />
+                <SmoothScrolling>{children}</SmoothScrolling>
 
-                {children}
                 <Footer />
             </body>
         </html>

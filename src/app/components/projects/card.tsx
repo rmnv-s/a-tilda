@@ -1,10 +1,24 @@
 import s from "./card.module.css";
 import Image from "next/image";
-import { eneFont } from "../../layout";
 
-export default function Card({ title, tags, img }) {
+import { StaticImageData } from "next/image";
+
+interface Tag {
+    id: number;
+    one: string;
+    two: string;
+    three: string;
+}
+
+interface CardProps {
+    title: string;
+    tags: Tag[];
+    img: StaticImageData;
+}
+
+const Card: React.FC<CardProps> = ({ title, tags, img }) => {
     return (
-        <div className={`${eneFont.className} ${s.card}`}>
+        <div className={s.card}>
             <Image
                 className={s.card__image}
                 src={img}
@@ -13,10 +27,14 @@ export default function Card({ title, tags, img }) {
             />
 
             {tags.map((tagObject) => (
-                <div key={tagObject.id}>
-                    {Object.values(tagObject).map((tag, index) => (
-                        <span key={index}>{tag}</span>
-                    ))}
+                <div className={s.card__tags} key={tagObject.id}>
+                    {Object.entries(tagObject)
+                        .filter(([key]) => key !== "id")
+                        .map(([key, tag]) => (
+                            <span className={s.card__tag} key={tag.id}>
+                                {tag}
+                            </span>
+                        ))}
                 </div>
             ))}
 
@@ -30,4 +48,6 @@ export default function Card({ title, tags, img }) {
             </h2>
         </div>
     );
-}
+};
+
+export default Card;

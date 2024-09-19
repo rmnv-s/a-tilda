@@ -1,9 +1,14 @@
 .projects {
-    margin: 0 20px;
+    position: relative;
+    /* margin: 0 20px 350px; */
+    /* position: fixed; */
+    z-index: 2;
+    background-color: #f1f0ee;
+    /* margin-bottom: 650px; */
+    padding: 100px 20px 500px;
 }
 
 .projects__list {
-    outline: 1px solid green;
     display: grid;
     /* grid-template-columns: repeat(auto-fit, minmax(500 px, 1fr)); */
     grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));

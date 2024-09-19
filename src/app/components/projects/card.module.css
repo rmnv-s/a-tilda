@@ -12,7 +12,7 @@
     font-size: 32px;
     line-height: 110%;
     /* font-size: calc(21px + 22 * (100vw - 320px) / 1580); */
-    color: #151515;
+    color: #141414;
 }
 
 .card__image {
@@ -22,8 +22,15 @@
     margin-bottom: 15px;
 }
 
-.tags {
+.card__tags {
     margin-bottom: 30px;
+}
+
+.card__tag {
+    text-transform: uppercase;
+    color: #808080;
+    margin-right: 20px;
+    font-size: 12px;
 }
 
 @media (max-width: 450px) {
