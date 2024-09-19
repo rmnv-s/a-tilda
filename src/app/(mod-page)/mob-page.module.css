@@ -12,6 +12,7 @@
     justify-content: center;
     text-align: center;
     max-width: 1200px;
+    padding: 0 10px;
 }
 .main {
     background-color: #eee;
@@ -66,4 +67,10 @@
     display: block;
     color: #b8b8b8;
     font-style: normal;
+}
+
+@media (max-width: 768px) {
+    .list__text {
+        grid-template-columns: 30px 1fr;
+    }
 }
