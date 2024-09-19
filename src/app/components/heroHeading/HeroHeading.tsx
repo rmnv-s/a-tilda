@@ -9,18 +9,20 @@ const animateHeading = {
 export default function HeroHeading() {
     return (
         <>
-            <motion.h1
-                className={s.heading}
-                variants={animateHeading}
-                initial="initial"
-                animate="animate"
-            >
-                {/* <span>Бесплатная</span> */}
-                Библиотека
-                <br />
-                модификаций <br />
-                для&nbsp;тильды
-            </motion.h1>
+            <div className={s.heroBlock}>
+                <motion.h1
+                    className={s.heading}
+                    variants={animateHeading}
+                    initial="initial"
+                    animate="animate"
+                >
+                    {/* <span>Бесплатная</span> */}
+                    Библиотека
+                    <br />
+                    модификаций <br />
+                    для&nbsp;тильды
+                </motion.h1>
+            </div>
         </>
     );
 }

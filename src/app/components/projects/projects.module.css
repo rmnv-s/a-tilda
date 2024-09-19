@@ -1,0 +1,35 @@
+.projects {
+    margin: 0 20px;
+}
+
+.projects__list {
+    outline: 1px solid green;
+    display: grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(500 px, 1fr)); */
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 20px;
+    list-style-type: none;
+}
+.projects__list_item {
+    min-height: 482px;
+}
+
+@media (min-width: 1920px) {
+    .projects__list {
+        grid-template-columns: repeat(auto-fit, minmax(650px, 1fr));
+    }
+}
+@media (max-width: 690px) {
+    .projects {
+        margin: 0;
+    }
+    .projects__list {
+        grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    }
+}
+
+@media (max-width: 450px) {
+    .projects__list {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+}
