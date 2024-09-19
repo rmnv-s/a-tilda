@@ -20,7 +20,7 @@ const Footer = () => {
                     href="https://t.me/rmnv-s"
                     target="_blank"
                 >
-                    Telegramm
+                    Telegram
                 </Link>
             </div>
         </footer>
