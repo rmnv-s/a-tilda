@@ -5,6 +5,15 @@ import img from "../../../../public/cardImg/phone-mob-menu.webp";
 
 import CodeSnippet from "../../components/сodeSnippet/сodeSnippet";
 
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Тильда — стандартное меню",
+    description: "...",
+    keywords:
+        "тильда, меню, мобильное меню, телефон, код для тильды, кастомные функции тильды",
+};
+
 export default function PnoneCenter() {
     const codeExample = `
 <style>

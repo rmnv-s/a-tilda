@@ -11,7 +11,7 @@ export default function Projects() {
                         img={card.image}
                         tags={card.tags}
                         title={card.title}
-                        // link={card.link}
+                        path={card.path}
                     />
                 ))}
             </div>

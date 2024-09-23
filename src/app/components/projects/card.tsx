@@ -1,5 +1,6 @@
 import s from "./card.module.css";
 import Image from "next/image";
+import Link from "next/link";
 
 import { StaticImageData } from "next/image";
 
@@ -8,6 +9,7 @@ interface Tag {
     one: string;
     two: string;
     three: string;
+    path: string;
 }
 
 interface CardProps {
@@ -16,37 +18,39 @@ interface CardProps {
     img: StaticImageData;
 }
 
-const Card: React.FC<CardProps> = ({ title, tags, img }) => {
+const Card: React.FC<CardProps> = ({ title, tags, img, path }) => {
     return (
-        <div className={s.card}>
-            <Image
-                className={s.card__image}
-                src={img}
-                alt="название"
-                priority
-            />
+        <Link href={`/${path}`} passHref>
+            <div className={s.card}>
+                <Image
+                    className={s.card__image}
+                    src={img}
+                    alt="название"
+                    priority
+                />
 
-            {tags.map((tagObject) => (
-                <div className={s.card__tags} key={tagObject.id}>
-                    {Object.entries(tagObject)
-                        .filter(([key]) => key !== "id")
-                        .map(([key, tag]) => (
-                            <span className={s.card__tag} key={tag.id}>
-                                {tag}
-                            </span>
-                        ))}
-                </div>
-            ))}
-
-            <h2 className={s.card__heading}>
-                {title.split("\n").map((line, index) => (
-                    <span key={index}>
-                        {line}
-                        <br />
-                    </span>
+                {tags.map((tagObject) => (
+                    <div className={s.card__tags} key={tagObject.id}>
+                        {Object.entries(tagObject)
+                            .filter(([key]) => key !== "id")
+                            .map(([key, tag]) => (
+                                <span className={s.card__tag} key={tag.id}>
+                                    {tag}
+                                </span>
+                            ))}
+                    </div>
                 ))}
-            </h2>
-        </div>
+
+                <h2 className={s.card__heading}>
+                    {title.split("\n").map((line, index) => (
+                        <span key={index}>
+                            {line}
+                            <br />
+                        </span>
+                    ))}
+                </h2>
+            </div>
+        </Link>
     );
 };
 

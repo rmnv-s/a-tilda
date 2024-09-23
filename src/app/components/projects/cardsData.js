@@ -1,4 +1,4 @@
-import phoneMobileMenu from "../../../../public/cardImg/phone-mob-menu.jpg";
+import phoneMobileMenu from "../../../../public/cardImg/phone-mob-menu.webp";
 import waveMenu from "../../../../public/cardImg/wave-menu.jpg";
 import twoBlocks from "../../../../public/cardImg/two-blocks.jpg";
 
@@ -15,6 +15,7 @@ const cardsData = [
                 three: "пример",
             },
         ],
+        path: "form-two-columns",
     },
     {
         id: "e2",
@@ -28,6 +29,7 @@ const cardsData = [
                 three: "ховер",
             },
         ],
+        path: "menu-wave",
     },
     {
         id: "e3",
@@ -41,6 +43,7 @@ const cardsData = [
                 three: "центр",
             },
         ],
+        path: "phone-center",
     },
     {
         id: "e4",
@@ -54,6 +57,7 @@ const cardsData = [
                 three: "стандартные",
             },
         ],
+        path: "blocks-two-columns",
     },
 ];
 
