@@ -9,6 +9,7 @@ import { useState } from "react";
 import s from "./codeSnippet.module.css";
 interface CodeSnippetProps {
     code: string;
+    language?: string; // Добавь сюда пропс language, если его нет
 }
 
 const CodeSnippet: React.FC<CodeSnippetProps> = ({ code, language }) => {
