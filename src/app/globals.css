@@ -16,5 +16,5 @@ html,
 body {
     background-color: #f1f0ee;
     scroll-behavior: auto;
-    overflow: hidden;
+    overflow: auto;
 }
