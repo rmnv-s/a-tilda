@@ -9,10 +9,10 @@ interface Tag {
     one: string;
     two: string;
     three: string;
-    path: string;
 }
 
 interface CardProps {
+    id: string;
     title: string;
     tags: Tag[];
     img: StaticImageData;
