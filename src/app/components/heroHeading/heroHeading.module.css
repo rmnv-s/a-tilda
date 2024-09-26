@@ -1,9 +1,14 @@
+.heroBlock {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 10rem;
+    background-color: #f1f0ee;
+    z-index: 2;
+}
 .heading {
-    position: absolute;
-    top: 35%;
-    /* left: 50%; */
-    transform: translate(-50%, -50%);
-
     font-size: calc(32px + 64 * (100vw - 320px) / 1580);
     line-height: 120%;
     text-transform: uppercase;
@@ -13,7 +18,7 @@
 
     animation: colorText 5s ease-in-out infinite;
     -webkit-animation: colorText 10s infinite linear;
-    background: linear-gradient(to right, #7308fa, #e239fb, #f6ed1e, #05cdaa);
+    background: linear-gradient(to right, #7308fa, #e239fb, #1e36f6, #05cdaa);
     background-size: 300%;
     background-clip: text;
     -webkit-background-clip: text;

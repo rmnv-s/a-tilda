@@ -1,3 +1,7 @@
+.header {
+    display: flex;
+    justify-content: center;
+}
 .logo {
     margin-top: 50px;
 }

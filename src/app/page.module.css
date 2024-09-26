@@ -1,8 +1,40 @@
-.main {
-    position: relative;
+/* 404 */
+.broken {
+    max-width: 100%;
+    min-height: 85vh;
+
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    position: relative;
+}
+
+.broken h1 {
+    font-size: calc(56px + 40 * (100vw - 320px) / 1580);
+}
+
+.broken span {
+    position: absolute;
+    font-size: calc(16px + 8 * (100vw - 320px) / 1580);
+    top: -15px;
+
+    text-transform: uppercase;
+}
+
+.broken__inner {
+    position: relative;
+
+    display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    align-items: center;
+}
+
+.link {
+    text-decoration: none;
+    font-size: calc(16px + 8 * (100vw - 320px) / 1580);
+    color: #3700ff;
+}
+
+.link:hover {
+    opacity: 0.7;
 }
