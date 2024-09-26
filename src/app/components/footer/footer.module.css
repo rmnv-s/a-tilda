@@ -1,8 +1,6 @@
 .footer {
     background-color: #141414;
-    /* position: fixed; */
-    /* left: 0; */
-    /* bottom: 0; */
+
     position: relative;
     width: 100%;
     min-height: 600px;
@@ -31,6 +29,7 @@
     color: #f1f0ee;
     text-transform: uppercase;
     text-decoration: none;
+    opacity: 0.3;
 }
 
 .link-policy {

@@ -7,6 +7,7 @@ export default function Projects() {
             <div className={s.projects__list}>
                 {cardsData.map((card) => (
                     <Card
+                        key={card.id}
                         id={card.id}
                         img={card.image}
                         tags={card.tags}

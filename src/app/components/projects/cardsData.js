@@ -17,7 +17,7 @@ const cardsData = [
             },
         ],
         path: "menu-wave",
-        slug: "card-2",
+        slug: "card-1",
     },
     {
         id: "e2",
@@ -32,7 +32,7 @@ const cardsData = [
             },
         ],
         path: "phone-center",
-        slug: "card-3",
+        slug: "card-2",
     },
     {
         id: "e3",
@@ -47,7 +47,7 @@ const cardsData = [
             },
         ],
         path: "blocks-two-columns",
-        slug: "card-4",
+        slug: "card-3",
     },
     {
         id: "e4",
@@ -62,6 +62,7 @@ const cardsData = [
             },
         ],
         path: "form-two-columns",
+        slug: "card-4",
     },
 ];
 
