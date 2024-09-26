@@ -1,6 +1,5 @@
 import s from "./header.module.css";
-// import Image from "next/image";
-// import logo from "../../../../public/atilda.svg";
+
 import SvgAtilda from "../icons/atildaLogo";
 import Link from "next/link";
 
