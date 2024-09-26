@@ -16,6 +16,7 @@ interface CardProps {
     title: string;
     tags: Tag[];
     img: StaticImageData;
+    path: string;
 }
 
 const Card: React.FC<CardProps> = ({ title, tags, img, path }) => {

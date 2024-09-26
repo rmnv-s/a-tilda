@@ -8,14 +8,43 @@ import CodeSnippet from "../../components/сodeSnippet/сodeSnippet";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-    title: "Тильда — стандартное меню",
-    description: "...",
+    metadataBase: new URL("https://atilda.ru"),
+    title: "Тильда — телефон в стандартном меню по центру",
+    description: "Тильда — телефон в стандартном меню по центру",
     keywords:
-        "тильда, меню, мобильное меню, телефон, код для тильды, кастомные функции тильды",
+        "тильда, меню, мобильное меню, эффект, телефон, код для тильды, модификация тильды",
+    openGraph: {
+        title: "Тильда — модификация стандартного меню",
+        description: "Tilda — модификация стандартного меню",
+        url: "https://atilda.ru/phone-center",
+        siteName: "Atilda",
+        images: {
+            url: "/cardImg/phone-mob-menu.webp",
+            width: 1200,
+            height: 779,
+            alt: "Тильда - телефон в стандартном меню по центру",
+        },
+
+        type: "website",
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "Tilda — модификация мобильного меню",
+        description:
+            "Мобильное меню тильда с телефоном по центру на мобильных устройств",
+
+        images: {
+            url: "/cardImg/phone-mob-menu.webp",
+            width: 1200,
+            height: 779,
+            alt: "Атильда - эффект волны при наведении на пункты меню",
+        },
+    },
 };
 
 export default function PnoneCenter() {
     const codeExample = `
+<!--https://atilda.ru/phone-center-->
 <style>
   @media only screen and (max-width: 980px) {
     /*укажите свой ID блока меню*/
@@ -58,8 +87,8 @@ export default function PnoneCenter() {
         <>
             <div className={g.heroBlock}>
                 <h1 className={g.heroBlock__heading}>
-                    Телефон в стандартном меню по центру на мобильных
-                    устройствах
+                    Номер телефона в{"\u00A0"}стандартном меню по{"\u00A0"}
+                    центру на{"\u00A0"}мобильных устройствах
                 </h1>
             </div>
 
@@ -74,15 +103,15 @@ export default function PnoneCenter() {
                     <section>
                         <div className={s.caption}>
                             <p className={s.caption__text}>
-                                Стандартное меню — блок МЕ201 «Меню с логотипом
-                                слева, ссылки на страницы справа»
+                                Стандартное меню тильды — блок МЕ201
+                                <br />
+                                «Меню с логотипом слева, ссылки на{"\u00A0"}
+                                страницы справа»
                             </p>
                             <p className={s.caption__text}>
                                 Бывает нужно добавить в список меню номер
-                                телефона или кнопку,&nbsp;и что бы
-                                на&nbsp;мобильной версии этот телефон не
-                                прятался в бургере меню, а был виден, даже если
-                                меню закрыто
+                                телефона или кнопку,{"\u00A0"}и что бы на
+                                мобильном версии телефон был по центру экрана
                             </p>
                         </div>
 
@@ -94,7 +123,7 @@ export default function PnoneCenter() {
                                     <div>
                                         <p>
                                             Добавляем блок меню МЕ 201 на
-                                            страницу
+                                            {"\u00A0"}страницу
                                         </p>
                                     </div>
                                 </div>

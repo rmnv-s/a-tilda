@@ -1,0 +1,15 @@
+.caption {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.caption :last-child {
+    grid-column: 1/2;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .caption {
+        grid-template-columns: 1fr;
+    }
+}

@@ -16,7 +16,7 @@
 }
 .main {
     background-color: #eee;
-    padding-bottom: 400px;
+    padding-bottom: 200px;
 }
 
 .main__inner {
@@ -67,6 +67,23 @@
     display: block;
     color: #b8b8b8;
     font-style: normal;
+}
+
+.contact {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+    margin-bottom: 200px;
+}
+
+.contact p {
+    font-size: calc(18px + 10 * (100vw - 320px) / 1580);
+    line-height: 130%;
+    margin-bottom: 10px;
+}
+
+.link-contact__tg {
+    text-decoration: none;
 }
 
 @media (max-width: 768px) {
