@@ -26,21 +26,6 @@ const eneFont = localFont({
     ],
 });
 
-export const atildaFont = localFont({
-    src: [
-        {
-            path: "./components/assets/fonts/Atilda-regular.woff2",
-            weight: "400",
-            style: "normal",
-        },
-        {
-            path: "./components/assets/fonts/Atilda-bold.woff2",
-            weight: "700",
-            style: "bold",
-        },
-    ],
-});
-
 export const metadata: Metadata = {
     title: "A-tilda",
     description: "кастомизируй тильду",
