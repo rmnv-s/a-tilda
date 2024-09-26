@@ -17,7 +17,7 @@ const Footer = () => {
                 </Link> */}
                 <Link
                     className={`${s.link}`}
-                    href="https://t.me/rmnv-s"
+                    href="https://t.me/rmnv_s"
                     target="_blank"
                 >
                     Telegram
