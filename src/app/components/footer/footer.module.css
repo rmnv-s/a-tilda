@@ -38,7 +38,7 @@
 
 @media (max-width: 450px) {
     .footer__bottom {
-        flex-direction: column;
+        /* flex-direction: column; */
     }
 
     .footer__bottom :not(:last-child) {
