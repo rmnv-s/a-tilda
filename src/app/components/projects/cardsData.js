@@ -2,6 +2,7 @@ import phoneMobileMenu from "../../../../public/cardImg/phone-mob-menu.webp";
 import waveMenu from "../../../../public/cardImg/wave.webp";
 import twoBlocks from "../../../../public/cardImg/block-two-columns.webp";
 import formTwoColumns from "../../../../public/cardImg/form-two-columns.webp";
+import twistText from "../../../../public/cardImg/twisttext.webp";
 
 const cardsData = [
     {
@@ -63,6 +64,21 @@ const cardsData = [
         ],
         path: "form-two-columns",
         slug: "card-4",
+    },
+    {
+        id: "e5",
+        image: twistText,
+        title: "Закручивание текста при наведени",
+        tags: [
+            {
+                id: 4,
+                one: "ховер",
+                two: "анимация",
+                three: "эффект",
+            },
+        ],
+        path: "twist-text",
+        slug: "card-5",
     },
 ];
 

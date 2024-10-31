@@ -9,19 +9,7 @@ const Footer = () => {
 
             <div className={s.footer__bottom}>
                 <p>MMXXIV</p>
-                {/* <Link
-                    className={`${s.link} ${s["link-policy"]}`}
-                    href="/policy"
-                >
-                    политика конфиденциальности
-                </Link> */}
-                <Link
-                    className={`${s.link}`}
-                    href="https://t.me/rmnv_s"
-                    target="_blank"
-                >
-                    Telegram
-                </Link>
+                <p>V — [01]</p>
             </div>
         </footer>
     );
