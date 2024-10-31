@@ -85,26 +85,23 @@ export default function TwistText() {
     const header = document.querySelectorAll('#rec806985777 .mod-text');
 
     header.forEach((element) => {
-    let innerText = element.innerText;
-    element.innerHTML = ""; // Очищаем текст
+        let innerText = element.innerText;
+        element.innerHTML = "";
 
-    let textContainer = document.createElement("div");
-    textContainer.classList.add("block");
+        let textContainer = document.createElement("div");
+        textContainer.classList.add("block");
 
-    // Создаем span для каждой буквы
-    for (let i = 0; i < innerText.length; i++) {
-    let span = document.createElement("span");
-    span.innerText =
-    innerText[i] === " " ? "\xa0" : innerText[i];
-    span.classList.add("letter");
+        for (let i = 0; i < innerText.length; i++) {
+            let span = document.createElement("span");
+            span.innerText = innerText[i] === " " ? "\xa0" : innerText[i];
+            span.classList.add("letter");
 
-    span.style.setProperty("--delay",  (i * 0.02) + "s");
-    textContainer.appendChild(span);
-    }
+            span.style.setProperty("--delay",  (i * 0.02) + "s");
+            textContainer.appendChild(span);
+        }
 
-    // Клонируем текстовый контейнер для второго текста
-    element.appendChild(textContainer);
-    element.appendChild(textContainer.cloneNode(true));
+        element.appendChild(textContainer);
+        element.appendChild(textContainer.cloneNode(true));
     });
 </script>
 	`;
